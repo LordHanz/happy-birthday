@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيد ميلاد سعيد | С днём рождения!</title>
+
+  <!-- Google Fonts: Tajawal for Arabic + Noto Sans for Cyrillic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Tajawal:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-primary: #FFFDF5;
+      --bg-card: #FEF9E7;
+      --accent-yellow: #F4B942;
+      --accent-yellow-hover: #E6A82E;
+      --secondary-gold: #8A6D1B;
+      --text-primary: #26231B;
+      --text-muted: #5F5847;
+      --border-soft: rgba(138, 109, 27, 0.2);
+      --shadow-soft: 0 14px 36px rgba(138, 109, 27, 0.08);
+      --shadow-lift: 0 20px 40px rgba(138, 109, 27, 0.14);
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Tajawal", "Noto Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      /* Subtle stationery dot-grid texture */
+      background-image: radial-gradient(rgba(138, 109, 27, 0.12) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    .ru {
+      font-family: "Noto Sans", sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin-inline: auto;
+    }
+
+    section {
+      padding-block: clamp(3.5rem, 6.5vw, 5.8rem);
+    }
+
+    /* =========================
+       SPLIT EDITORIAL HERO
+    ========================= */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      padding-block: 3.5rem 2.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4rem);
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: clamp(2rem, 5vw, 4rem);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Delicate corner flourish */
+    .hero-grid::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px dashed rgba(138, 109, 27, 0.22);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background-color: var(--bg-primary);
+      border: 1px solid rgba(138, 109, 27, 0.28);
+      color: var(--secondary-gold);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.45rem 1.2rem;
+      border-radius: 999px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-pill-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: var(--accent-yellow);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.32;
+      color: var(--text-primary);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero h1 .underline-accent {
+      background: linear-gradient(180deg, transparent 62%, rgba(244, 185, 66, 0.55) 62%);
+      padding-inline: 4px;
+      border-radius: 4px;
+    }
+
+    .hero-text {
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 2.2rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      background-color: var(--accent-yellow);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 1.06rem;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.92rem 2.1rem;
+      border-radius: 16px;
+      border: 1.5px solid rgba(138, 109, 27, 0.18);
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(244, 185, 66, 0.3);
+      transition: transform 0.35s var(--ease), background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background-color: var(--accent-yellow-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(244, 185, 66, 0.4);
+      outline: none;
+    }
+
+    /* Hero Arch Emblem (Left side in RTL) */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .arch-frame {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 4 / 5;
+      background-color: var(--bg-primary);
+      border: 1.5px solid rgba(138, 109, 27, 0.28);
+      border-radius: 160px 160px 24px 24px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      box-shadow: inset 0 0 0 8px var(--bg-card), var(--shadow-soft);
+    }
+
+    .arch-caption {
+      margin-top: 1.1rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--secondary-gold);
+    }
+
+    .arch-subcaption {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 840px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-text {
+        margin-inline: auto;
+      }
+      .arch-frame {
+        max-width: 245px;
+        aspect-ratio: 1 / 1.1;
+      }
+    }
+
+    /* =========================
+       SECTION HEADINGS
+    ========================= */
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      color: var(--secondary-gold);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.28rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.8vw, 2.45rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    /* =========================
+       POSTCARD SCRAPBOOK CARDS
+    ========================= */
+    .memories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.85rem;
+      perspective: 1200px;
+    }
+
+    .memory-card {
+      min-height: 360px;
+      cursor: pointer;
+      outline: none;
+      transition: transform 0.4s var(--ease);
+    }
+
+    /* Gentle staggered magazine rhythm on desktop */
+    @media (min-width: 960px) {
+      .memory-card:nth-child(even) {
+        transform: translateY(18px);
+      }
+      .memory-card:nth-child(even):hover {
+        transform: translateY(10px) rotate(1.5deg);
+      }
+      .memory-card:nth-child(odd):hover {
+        transform: translateY(-8px) rotate(-1.5deg);
+      }
+    }
+
+    @media (max-width: 959px) {
+      .memory-card:hover {
+        transform: translateY(-6px);
+      }
+    }
+
+    .memory-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      transform-style: preserve-3d;
+      transition: transform 0.72s var(--ease);
+    }
+
+    .memory-card.is-flipped .memory-inner {
+      transform: rotateY(180deg);
+    }
+
+    .memory-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 1.3rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Postage-style inner dashed frame */
+    .memory-face::after {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px dashed rgba(138, 109, 27, 0.22);
+      border-radius: 17px;
+      pointer-events: none;
+    }
+
+    .postcard-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stamp-badge {
+      background-color: var(--accent-yellow);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.3rem 0.85rem;
+      border-radius: 10px;
+      border: 1px dashed rgba(138, 109, 27, 0.45);
+    }
+
+    .card-number {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--secondary-gold);
+    }
+
+    .postcard-art {
+      background-color: var(--bg-primary);
+      border-radius: 16px;
+      border: 1px solid rgba(138, 109, 27, 0.14);
+      height: 155px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.05rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .memory-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .flip-cue {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--secondary-gold);
+      margin-top: 0.7rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Card Back */
+    .memory-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(145deg, #FEF9E7 0%, #FBF0C9 100%);
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem 1.6rem;
+    }
+
+    .back-word {
+      color: var(--secondary-gold);
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .memory-note {
+      font-size: 1.04rem;
+      color: var(--text-primary);
+      line-height: 1.85;
+      margin-bottom: 1.3rem;
+    }
+
+    /* =========================
+       INTERACTIVE GIFT BOX SECTION
+    ========================= */
+    .gift-stage {
+      max-width: 680px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .gift-box-btn {
+      position: relative;
+      width: 240px;
+      height: 220px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 0.5rem;
+      transition: transform 0.35s var(--ease);
+    }
+
+    .gift-box-btn:hover,
+    .gift-box-btn:focus-visible {
+      transform: translateY(-6px);
+      outline: none;
+    }
+
+    .gift-bow {
+      position: relative;
+      width: 84px;
+      height: 30px;
+      margin-bottom: -4px;
+      z-index: 3;
+      transition: transform 0.45s var(--ease), opacity 0.35s ease;
+    }
+
+    .gift-bow::before,
+    .gift-bow::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      width: 40px;
+      height: 26px;
+      border: 4px solid var(--secondary-gold);
+      background-color: var(--accent-yellow);
+      border-radius: 50% 50% 0 50%;
+    }
+
+    .gift-bow::before {
+      left: 2px;
+      transform: rotate(-16deg);
+    }
+
+    .gift-bow::after {
+      right: 2px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(16deg);
+    }
+
+    .gift-lid {
+      width: 224px;
+      height: 44px;
+      background-color: var(--bg-card);
+      border: 2px solid var(--secondary-gold);
+      border-radius: 14px;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 8px 18px rgba(138, 109, 27, 0.14);
+      transition: transform 0.5s var(--ease), opacity 0.4s ease;
+    }
+
+    .gift-lid::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 30px;
+      background-color: var(--accent-yellow);
+      border-inline: 1.5px solid var(--secondary-gold);
+    }
+
+    .gift-base {
+      width: 204px;
+      height: 126px;
+      background-color: var(--bg-card);
+      border: 2px solid var(--secondary-gold);
+      border-top: none;
+      border-radius: 0 0 20px 20px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.45s var(--ease), opacity 0.4s ease;
+    }
+
+    .gift-base::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 30px;
+      background-color: var(--accent-yellow);
+      border-inline: 1.5px solid var(--secondary-gold);
+    }
+
+    .gift-tag {
+      position: relative;
+      z-index: 2;
+      background-color: var(--bg-primary);
+      border: 1.5px solid var(--secondary-gold);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      box-shadow: 0 4px 10px rgba(38, 35, 27, 0.08);
+    }
+
+    /* Gift Opening Animation */
+    .gift-box-btn.is-opening .gift-lid,
+    .gift-box-btn.is-opening .gift-bow {
+      transform: translateY(-42px) rotate(-8deg);
+      opacity: 0;
+    }
+
+    .gift-box-btn.is-opening .gift-base {
+      transform: scale(0.92);
+      opacity: 0;
+    }
+
+    .gift-box-btn.is-hidden {
+      display: none;
+    }
+
+    /* Letter Card Revealed */
+    .message-card {
+      display: none;
+      width: 100%;
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lift);
+      padding: clamp(2rem, 4.5vw, 3.2rem);
+      text-align: center;
+      position: relative;
+      opacity: 0;
+      transform: translateY(22px) scale(0.97);
+    }
+
+    .message-card::after {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed rgba(138, 109, 27, 0.24);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    .message-card.is-visible {
+      display: block;
+      animation: popReveal 0.65s var(--ease) forwards;
+    }
+
+    @keyframes popReveal {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .message-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .message-ru-tag {
+      display: inline-block;
+      background-color: var(--accent-yellow);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.32rem 1.15rem;
+      border-radius: 999px;
+      margin-bottom: 1.2rem;
+    }
+
+    .message-title {
+      font-size: clamp(1.5rem, 3.2vw, 2rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .message-body {
+      font-size: 1.08rem;
+      color: var(--text-primary);
+      line-height: 1.9;
+      max-width: 560px;
+      margin-inline: auto;
+      margin-bottom: 1.8rem;
+    }
+
+    .wish-panel {
+      background-color: var(--bg-primary);
+      border: 1.5px solid rgba(138, 109, 27, 0.2);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .wish-kicker {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--secondary-gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .wish-quote {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      min-height: 3em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .wish-quote.is-changing {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 1.5px solid rgba(138, 109, 27, 0.35);
+      color: var(--secondary-gold);
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      padding: 0.82rem 1.5rem;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: background-color 0.25s ease;
+    }
+
+    .btn-outline:hover,
+    .btn-outline:focus-visible {
+      background-color: rgba(138, 109, 27, 0.08);
+      outline: none;
+    }
+
+    /* Confetti */
+    .confetti-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 99;
+      overflow: hidden;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      top: -14px;
+      border-radius: 3px;
+      animation: fallDown linear forwards;
+    }
+
+    @keyframes fallDown {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* =========================
+       MINIMALIST FOOTER
+    ========================= */
+    footer {
+      padding-block: 2.8rem 3.2rem;
+      text-align: center;
+    }
+
+    .footer-box {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 1.3rem 2.4rem;
+      box-shadow: 0 6px 18px rgba(138, 109, 27, 0.06);
+    }
+
+    .footer-signoff {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .footer-ru {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--secondary-gold);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="hero-pill-dot" aria-hidden="true"></span>
+            <span class="ru" lang="ru">«С днём рождения!»</span>
+          </div>
+
+          <h1>
+            كل عامٍ وقلبكِ <span class="underline-accent">مُشرقٌ بالفرح</span>
+          </h1>
+
+          <p class="hero-text">
+            اليوم نحتفي بكِ، وبروحكِ الدافئة التي تمنح الأيام معنىً أجمل.
+            بطاقات صغيرة وأمنيات صادقة جُمعت هنا لأجلكِ.
+          </p>
+
+          <a href="#gift" class="btn-primary">
+            <span>اكتشف المفاجأة</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <!-- Russian Chamomile & Warm Sun Illustration -->
+            <svg width="118" height="118" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+              <circle cx="60" cy="60" r="46" fill="#FEF9E7" stroke="#F4B942" stroke-width="2.5" stroke-dasharray="6 5" />
+              <g stroke="#8A6D1B" stroke-width="2.2" stroke-linecap="round">
+                <ellipse cx="60" cy="27" rx="7" ry="15" fill="#FFFDF5" />
+                <ellipse cx="60" cy="93" rx="7" ry="15" fill="#FFFDF5" />
+                <ellipse cx="27" cy="60" rx="15" ry="7" fill="#FFFDF5" />
+                <ellipse cx="93" cy="60" rx="15" ry="7" fill="#FFFDF5" />
+                <ellipse cx="37" cy="37" rx="7" ry="14" transform="rotate(-45 37 37)" fill="#FFFDF5" />
+                <ellipse cx="83" cy="83" rx="7" ry="14" transform="rotate(-45 83 83)" fill="#FFFDF5" />
+                <ellipse cx="83" cy="37" rx="7" ry="14" transform="rotate(45 83 37)" fill="#FFFDF5" />
+                <ellipse cx="37" cy="83" rx="7" ry="14" transform="rotate(45 37 83)" fill="#FFFDF5" />
+              </g>
+              <circle cx="60" cy="60" r="15" fill="#F4B942" stroke="#8A6D1B" stroke-width="2.5" />
+            </svg>
+            <p class="arch-caption">يوم ميلادٍ سعيد</p>
+            <span class="arch-subcaption"><span class="ru" lang="ru">Светлого праздника</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= POSTCARD SCRAPBOOK ================= -->
+    <section id="memories" aria-labelledby="memories-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">بطاقات بريدية للذكرى</span>
+          <h2 class="section-title" id="memories-title">أربع كلمات تصفُ وجودكِ</h2>
+          <p class="section-desc">اضغط على أي بطاقة بريدية لقلبها وقراءة الملاحظة المكتوبة خلفها.</p>
+        </div>
+
+        <div class="memories-grid">
+          <!-- Card 1 -->
+          <article class="memory-card" tabindex="0" role="button" aria-pressed="false" aria-label="بطاقة ابتسامة، اضغط للقلب">
+            <div class="memory-inner">
+              <div class="memory-face">
+                <div class="postcard-top">
+                  <span class="stamp-badge"><span class="ru" lang="ru">Улыбка</span></span>
+                  <span class="card-number">01</span>
+                </div>
+                <div class="postcard-art" aria-hidden="true">
+                  <svg width="86" height="86" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="32" fill="#FEF9E7" stroke="#F4B942" stroke-width="4" />
+                    <circle cx="38" cy="43" r="3.5" fill="#26231B" />
+                    <circle cx="62" cy="43" r="3.5" fill="#26231B" />
+                    <path d="M36 58c5 7 23 7 28 0" stroke="#8A6D1B" stroke-width="3.5" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3 class="memory-title">ابتسامةٌ تسبق الكلام</h3>
+                <span class="flip-cue">اقلب البطاقة ↺</span>
+              </div>
+
+              <div class="memory-face memory-back">
+                <span class="back-word"><span class="ru" lang="ru">Улыбка</span> • ابتسامة</span>
+                <p class="memory-note">
+                  ضحكتكِ الصادقة هي الدليل الدائم على أن أبسط اللحظات يمكن أن تصبح أروع الذكريات.
+                </p>
+                <span class="flip-cue">عودة للواجهة ↻</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="memory-card" tabindex="0" role="button" aria-pressed="false" aria-label="بطاقة دفء، اضغط للقلب">
+            <div class="memory-inner">
+              <div class="memory-face">
+                <div class="postcard-top">
+                  <span class="stamp-badge"><span class="ru" lang="ru">Тепло</span></span>
+                  <span class="card-number">02</span>
+                </div>
+                <div class="postcard-art" aria-hidden="true">
+                  <svg width="86" height="86" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="52" r="20" fill="#F4B942" stroke="#8A6D1B" stroke-width="3" />
+                    <path d="M50 16v9M50 79v9M14 52h9M77 52h9M25 27l6 6M69 71l6 6M75 27l-6 6M31 71l-6 6" stroke="#8A6D1B" stroke-width="3" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3 class="memory-title">دفءُ الحضور والرفقة</h3>
+                <span class="flip-cue">اقلب البطاقة ↺</span>
+              </div>
+
+              <div class="memory-face memory-back">
+                <span class="back-word"><span class="ru" lang="ru">Тепло</span> • دفء</span>
+                <p class="memory-note">
+                  في حضوركِ طمأنينة تشبه جلسة دافئة مع كوب شاي في مساءٍ هادئ لا يغادره الصفاء.
+                </p>
+                <span class="flip-cue">عودة للواجهة ↻</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="memory-card" tabindex="0" role="button" aria-pressed="false" aria-label="بطاقة سعادة، اضغط للقلب">
+            <div class="memory-inner">
+              <div class="memory-face">
+                <div class="postcard-top">
+                  <span class="stamp-badge"><span class="ru" lang="ru">Счастье</span></span>
+                  <span class="card-number">03</span>
+                </div>
+                <div class="postcard-art" aria-hidden="true">
+                  <svg width="86" height="86" viewBox="0 0 100 100" fill="none">
+                    <path d="M50 18l8 19 20 2-15 13 4 20-17-10-17 10 4-20-15-13 20-2 8-19z" fill="#FEF9E7" stroke="#8A6D1B" stroke-width="3.2" stroke-linejoin="round" />
+                    <circle cx="50" cy="50" r="6" fill="#F4B942" />
+                  </svg>
+                </div>
+                <h3 class="memory-title">فرحٌ لا يُقاس بالوقت</h3>
+                <span class="flip-cue">اقلب البطاقة ↺</span>
+              </div>
+
+              <div class="memory-face memory-back">
+                <span class="back-word"><span class="ru" lang="ru">Счастье</span> • سعادة</span>
+                <p class="memory-note">
+                  أتمنى لكِ سعادةً متجددةً في كل صباح، وأياماً تبتسم لكِ بقدر ما تزرعين من خير حولكِ.
+                </p>
+                <span class="flip-cue">عودة للواجهة ↻</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="memory-card" tabindex="0" role="button" aria-pressed="false" aria-label="بطاقة حلم، اضغط للقلب">
+            <div class="memory-inner">
+              <div class="memory-face">
+                <div class="postcard-top">
+                  <span class="stamp-badge"><span class="ru" lang="ru">Мечта</span></span>
+                  <span class="card-number">04</span>
+                </div>
+                <div class="postcard-art" aria-hidden="true">
+                  <svg width="86" height="86" viewBox="0 0 100 100" fill="none">
+                    <path d="M22 54L78 24L62 78L46 58L22 54Z" fill="#FEF9E7" stroke="#8A6D1B" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M78 24L46 58" stroke="#F4B942" stroke-width="3" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3 class="memory-title">أحلامٌ تعانق السماء</h3>
+                <span class="flip-cue">اقلب البطاقة ↺</span>
+              </div>
+
+              <div class="memory-face memory-back">
+                <span class="back-word"><span class="ru" lang="ru">Мечта</span> • حلم</span>
+                <p class="memory-note">
+                  ليكن هذا العام بدايةً لتحقيق كل ما تمنّيتِه طويلاً، وبأجمل صورة ممكنة.
+                </p>
+                <span class="flip-cue">عودة للواجهة ↻</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE GIFT BOX ================= -->
+    <section id="gift" aria-labelledby="gift-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">هدية الكلمات</span>
+          <h2 class="section-title" id="gift-title">صندوق المفاجأة</h2>
+          <p class="section-desc">اضغط على صندوق الهدية لفتحه وقراءة الرسالة الخاصة.</p>
+        </div>
+
+        <div class="gift-stage">
+          <button type="button" class="gift-box-btn" id="giftBoxBtn" aria-label="اضغط لفتح صندوق الهدية">
+            <div class="gift-bow" aria-hidden="true"></div>
+            <div class="gift-lid" aria-hidden="true"></div>
+            <div class="gift-base">
+              <span class="gift-tag">افتح الهدية 🎁</span>
+            </div>
+          </button>
+
+          <div class="message-card" id="messageCard" aria-live="polite">
+            <div class="message-inner">
+              <span class="message-ru-tag">
+                <span class="ru" lang="ru">От всего сердца</span> • من القلب
+              </span>
+
+              <h3 class="message-title">رسالةٌ لعامكِ الجديد</h3>
+
+              <p class="message-body">
+                في يوم ميلادكِ، أرجو لكِ عاماً يشبه نقاء روحكِ؛ عاماً مليئاً بالسكينة،
+                والخطوات الموفقة، والضحكات التي لا تنقطع. دمتِ شخصاً يترك أثراً جميلاً أينما حلّ.
+              </p>
+
+              <div class="wish-panel">
+                <span class="wish-kicker">أمنية اليوم لكِ:</span>
+                <p class="wish-quote" id="wishQuote">
+                  قلباً مطمئناً، وصباحاتٍ مشرقةً بالأمل والبهجة.
+                </p>
+              </div>
+
+              <div class="action-row">
+                <button type="button" class="btn-primary" id="cycleWishBtn">
+                  أمنية أخرى ✨
+                </button>
+                <button type="button" class="btn-outline" id="resetGiftBtn">
+                  إغلاق الصندوق
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= MINIMALIST FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="footer-box">
+        <p class="footer-signoff">مع أطيب التمنيات بعامٍ سعيد ومضيء 💛</p>
+        <p class="footer-ru"><span class="ru" lang="ru">«Всего самого светлого!»</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /* 1. Postcard Flip Interaction */
+      const cards = document.querySelectorAll(".memory-card");
+
+      function flipCard(card) {
+        const flipped = card.classList.toggle("is-flipped");
+        card.setAttribute("aria-pressed", String(flipped));
+      }
+
+      cards.forEach((card) => {
+        card.addEventListener("click", () => flipCard(card));
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            flipCard(card);
+          }
+        });
+      });
+
+      /* 2. Gift Box Reveal & Confetti */
+      const giftBoxBtn = document.getElementById("giftBoxBtn");
+      const messageCard = document.getElementById("messageCard");
+      const resetGiftBtn = document.getElementById("resetGiftBtn");
+      const confettiLayer = document.getElementById("confettiLayer");
+
+      function launchConfetti() {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const palette = ["#F4B942", "#8A6D1B", "#FEF9E7", "#E6C770"];
+        for (let i = 0; i < 30; i++) {
+          const piece = document.createElement("span");
+          piece.className = "confetti-piece";
+          const w = Math.random() * 8 + 5;
+          const h = Math.random() * 6 + 6;
+          piece.style.width = `${w}px`;
+          piece.style.height = `${h}px`;
+          piece.style.left = `${Math.random() * 100}%`;
+          piece.style.backgroundColor = palette[i % palette.length];
+          piece.style.animationDuration = `${Math.random() * 1.5 + 1.8}s`;
+          piece.style.animationDelay = `${Math.random() * 0.3}s`;
+          confettiLayer.appendChild(piece);
+
+          piece.addEventListener("animationend", () => piece.remove());
+        }
+      }
+
+      giftBoxBtn.addEventListener("click", () => {
+        if (giftBoxBtn.classList.contains("is-opening")) return;
+        giftBoxBtn.classList.add("is-opening");
+        launchConfetti();
+
+        setTimeout(() => {
+          giftBoxBtn.classList.add("is-hidden");
+          messageCard.classList.add("is-visible");
+        }, 420);
+      });
+
+      resetGiftBtn.addEventListener("click", () => {
+        messageCard.classList.remove("is-visible");
+        giftBoxBtn.classList.remove("is-hidden", "is-opening");
+      });
+
+      /* 3. Wish Cycler */
+      const wishes = [
+        "قلباً مطمئناً، وصباحاتٍ مشرقةً بالأمل والبهجة.",
+        "نجاحاتٍ متتالية تفتح لكِ أبواباً أجمل مما تتوقعين.",
+        "صحةً وافيةً، وضحكاتٍ تدوم في كل لقاء.",
+        "تحقيقاً قريباً لكل أمنيةٍ لطالما دعوتِ بها.",
+        "أياماً دافئة مفعمة بالحب والضوء — Счастья и света!"
+      ];
+
+      let wishIdx = 0;
+      const wishQuote = document.getElementById("wishQuote");
+      const cycleWishBtn = document.getElementById("cycleWishBtn");
+
+      cycleWishBtn.addEventListener("click", () => {
+        wishQuote.classList.add("is-changing");
+
+        setTimeout(() => {
+          wishIdx = (wishIdx + 1) % wishes.length;
+          wishQuote.textContent = wishes[wishIdx];
+          wishQuote.classList.remove("is-changing");
+        }, 220);
+      });
+    })();
+  </script>
+</body>
+</html>
